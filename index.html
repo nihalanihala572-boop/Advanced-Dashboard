@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Advanced Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <header>
+    <h1>Advanced Dashboard</h1>
+  </header>
+
+  <aside class="sidebar">
+    <button class="tab-btn active" data-dashboard="tasks">Tasks</button>
+    <button class="tab-btn" data-dashboard="projects">Projects</button>
+    <button class="tab-btn" data-dashboard="stats">User Stats</button>
+    <button class="tab-btn" data-dashboard="live">Live Feed</button>
+  </aside>
+
+  <main>
+    <!-- Tasks Dashboard -->
+    <section id="tasks" class="dashboard active">
+      <div class="task-form">
+        <input type="text" id="taskInput" placeholder="Enter new task">
+        <button id="addTaskBtn">Add Task</button>
+      </div>
+      <div class="search-bar">
+        <input type="text" id="searchInput" placeholder="Search tasks">
+      </div>
+      <div class="task-list" id="taskList"></div>
+      <canvas id="taskChart"></canvas>
+    </section>
+
+    <!-- Projects Dashboard -->
+    <section id="projects" class="dashboard">
+      <h2>Projects Overview</h2>
+      <div class="project-cards" id="projectList"></div>
+    </section>
+
+    <!-- User Stats Dashboard -->
+    <section id="stats" class="dashboard">
+      <h2>User Statistics</h2>
+      <canvas id="userChart"></canvas>
+    </section>
+
+    <!-- Live Feed Dashboard -->
+    <section id="live" class="dashboard">
+      <h2>Live News Feed</h2>
+      <ul id="newsFeed"></ul>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
